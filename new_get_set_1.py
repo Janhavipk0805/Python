@@ -15,5 +15,5 @@ class Employee:
         print("Employee Name:",self.__name)
         print("Employee Salary:",self.__salary)
 e1 = Employee()
-e1.set_data("Amit",1001,30000)
+e1.set_data("Amit",1001,-500)
 e1.get_data()
