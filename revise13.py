@@ -27,10 +27,10 @@ class Student:
        print("ADBMS:",self.__adbms)
        print("Total:",total)
        print("Percentage:",per)
-       if per >= 40:
-             print("Pass")
-       else:
-            print("Fail")
+    #    if per >= 40:
+    #          print("Pass")
+    #    else:
+    #         print("Fail")
 s1 = Student()
 
 name = input("Enter your name:")
