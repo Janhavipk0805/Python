@@ -1,11 +1,14 @@
-class Account:
+class Engine:
     def display(self):
-        print("Account details")
-class Bank:
+        print("Engine started")
+class Car:
     def __init__(self):
-        self.acc = Account() #create account object
-    def show(self):
-        self.acc.display()
-        print("Delegation created")
-b = Bank()
-b.show()
+        self.e = Engine()
+    def drive(self,name):
+        self.e.display()
+        self.name = name
+        print("Owner's name:",self.name)
+        print("Car moving")
+name = input("Enter name:")
+c1 = Car()
+c1.drive(name)
