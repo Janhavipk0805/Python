@@ -1,0 +1,4 @@
+MyPackage/
+    __init__.py
+    maths.py
+main.py
